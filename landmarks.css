@@ -1,0 +1,99 @@
+:root {
+  --bg:#f6f7fb;
+  --card:#fff;
+  --muted:#6b7280;
+  --shadow:0 6px 20px rgba(16,24,40,0.08);
+  font-family:'Cairo',sans-serif;
+}
+body {
+  margin:0; background:var(--bg); color:#0f172a;
+}
+header {
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo {
+    width: 56px;
+    height:56px;
+    border-radius:12px;
+    overflow:hidden;  
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:none;  
+    box-shadow:var(--shadow);
+  }
+  
+  .logo-img {
+    width:100%;
+    height:100%;
+    object-fit:contain;  
+  }
+.title {font-size:20px;font-weight:700;}
+.subtitle {color:var(--muted);font-size:13px;}
+.grid {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;padding:20px;
+}
+.card {
+  background:var(--card);border-radius:14px;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;overflow:hidden;
+}
+.card-hero {
+  height:150px;background-size:cover;background-position:center;position:relative;
+}
+.tag {
+  position:absolute;bottom:10px;left:10px;background:#fff;
+  padding:5px 10px;border-radius:8px;font-size:12px;
+}
+.card-body {padding:15px;display:flex;flex-direction:column;gap:10px;}
+.cafe-name {display:flex;justify-content:space-between;align-items:center;}
+.rating {background:#fff;padding:5px 10px;border-radius:12px;font-size:13px;}
+.desc {margin:0;color:var(--muted);font-size:14px;}
+.meta {font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:10px;}
+.actions {margin-top:auto;}
+.btn {
+  border:0;padding:8px 12px;border-radius:8px;cursor:pointer;
+  background:#0ea5a6;color:#fff;font-weight:600;
+}
+.btn.secondary {background:#fff;border:1px solid #ddd;color:#0f172a;}
+footer {text-align:center;padding:20px;color:var(--muted);}
+.modal-backdrop {
+  position:fixed;inset:0;background:rgba(0,0,0,.5);
+  display:none;align-items:center;justify-content:center;z-index:50;
+}
+.modal {
+  background:#fff;border-radius:12px;max-width:600px;width:90%;overflow:hidden;
+}
+.modal header {
+  padding:10px 15px;border-bottom:1px solid #eee;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.modal .content {padding:15px;}
+.close-btn {background:none;border:0;font-size:18px;cursor:pointer;}
+
+
+
+.back-container {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.back-btn {
+  background-color: #000;
+  color: #fff;
+  font-family: 'Cairo', sans-serif;
+  font-size: 18px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background-color: #333;
+  transform: scale(1.05);
+}

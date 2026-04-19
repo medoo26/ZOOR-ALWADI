@@ -1,0 +1,107 @@
+ 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ 
+body, html {
+  height: 100%;
+  font-family: "Tajawal", Arial, sans-serif;
+  background-color: #f7f7f7;
+  display: flex;
+  flex-direction: column;  
+}
+
+ 
+#header {
+  background-color: #000;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+  padding: 0 20px;
+  flex-shrink: 0;  
+}
+
+#h_content {
+  color: #fff;
+  text-align: right;
+}
+
+#header-img img {
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+}
+
+ 
+.icon-menu {
+  background-color: transparent;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.icon-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  justify-items: center;
+}
+
+.icon-grid a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.icon-grid a:hover {
+  transform: scale(1.1);
+  color: #FFD700;
+}
+
+.icon-grid a img {
+  width: 65px;
+  height: 65px;
+  margin-bottom: 8px;
+}
+
+ 
+main {
+  flex: 1;  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main h1 {
+  text-align: center;
+}
+
+ 
+#page_bottom {
+  width: 100%;
+  background-color: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  flex-shrink: 0;  
+}
+
+.footer-content h2,
+.footer-content h3 {
+  color: #fff;
+  margin: 5px 0;
+}
+
+#F-psau-logo {
+  max-width: 220px;
+}

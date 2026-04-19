@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ZW-Manage Accounts</title>
+<link rel="stylesheet" href="manage_accounts.css">
+</head>
+<body>
+
+<h1 class="page-title">Manage Accounts</h1>
+
+<div class="form-container">
+  <h2>Add Account</h2>
+  <form method="post" action="manage_accounts.php">
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="text" name="password" placeholder="Password" required>
+      <label for="role">Select Role:</label>
+      <select name="role" id="role" required>
+          <option value="tourist">Tourist</option>
+          <option value="admin">Admin</option>
+          <option value="business_o">Business Owner</option>
+      </select>
+      <button type="submit" name="add">Add Account</button>
+  </form>
+
+  <h2>Delete Account</h2>
+  <form method="POST" action="manage_accounts.php">
+      <input type="email" name="email" placeholder="Enter user's email" required>
+      <button type="submit" name="delete">Delete Account</button>
+  </form>
+
+  <button class="back-btn" onclick="window.location.href='Admin.html'">Back to Admin</button>
+</div>
+
+
+</body>
+</html>

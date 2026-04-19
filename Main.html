@@ -1,0 +1,97 @@
+
+<html>
+<head>
+   
+    <title>
+        ZOOR ALWADI
+    </title>
+    <meta name="description" content="œ·Ì·ﬂ «·‘«„· ·«” ﬂ‘«› «·„Ê«ﬁ⁄ «· «—ÌŒÌ… ° «·”Ì«ÕÌ… Ê«·„⁄«·„ «·ÿ»Ì⁄Ì… ›Ì Ê«œÌ «·œÊ«”—. Œÿÿ†·—Õ· ﬂ†„⁄‰«!" >
+<link rel="stylesheet" href="Main.css"></head>
+
+<body>
+ 
+
+<header id="header">
+  
+  <section id="header-img"><img src="Midea/header&end/header4.PNG" width="90" height="90"></section>
+  <section id="h_content">
+  <p id="h_zoor_alwadi">ZOOR ALWADI</p>
+  <p id="h_zoor_alwadi_A"> “Ê— «·Ê«œÌ</p></section>
+</header>
+
+
+
+
+
+<section class="Container">
+    <div class="slider-wrapper">
+        <div class="slider">
+            <img src="Midea/Slider_images/Sliderimg1.jpg" alt="login" id="Slider1">
+        <img src="Midea/Slider_images/Sliderimg2.jpg" alt="about us " id="Slider2"> 
+        <img src="Midea/Slider_images/Sliderimg3.jpg" alt="about us " id="Slider3"> 
+        
+        </div>
+        <div class="slider-nav">
+            <a href="#Slider1"></a>
+            <a href="#Slider2"></a>
+            <a href="#Slider3"></a>
+        </div>
+    </div >
+
+</section>
+
+<script>
+  const slider = document.querySelector('.slider');
+  let index = 0;
+
+  setInterval(() => {
+    index = (index + 1) % slider.children.length;
+    slider.scrollTo({
+      left: slider.children[index].offsetLeft,
+      behavior: 'smooth'
+    });
+  }, 3000); 
+</script> 
+
+
+<h1 class="WELCOMING"> WELCOME TO ZOOR ALWADI WEBSITE</h1>
+
+
+<div class="buttons">
+  <button id="loginB" type="button" onclick="window.location.href='login.html'"> 
+        <span>LOGIN</span>
+  </button>
+
+  <button id="about_us" type="button" onclick="window.location.href='about_us.html'"> 
+    
+    <span>ABOUT US</span>
+  </button> 
+</div>
+
+
+
+
+
+
+<footer id="page_bottom">
+  
+  <div class="footer-content">
+    
+    <h2 id="F-contact-us">contact US: </h2>
+    <h3 id="F-cu-Num">011-111</h3>
+    <h3 id="f-cu-email">zooralwadi@outlook.sa</h3>
+
+
+  </div>
+  <footer>
+      <img src="Midea/psau-logo2.PNG" alt="psau-logo" id="F-psau-logo"> 
+
+  </footer>
+</footer>   
+
+
+
+</body>
+
+
+</html>

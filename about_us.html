@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>من نحن | زور الوادي</title>
+  <style>
+    :root{
+      --bg:#f8f9fb;
+      --card:#ffffff;
+      --text:#1f2937;
+      --muted:#6b7280;
+      --accent:#0ea5e9;
+      --border:#e5e7eb;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family: "Tajawal", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"}
+    .wrap{max-width:920px;margin:40px auto;padding:0 16px}
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:14px;
+      padding:28px;
+      box-shadow:0 4px 16px rgba(0,0,0,.05);
+    }
+    .badge{
+      display:inline-block;
+      padding:6px 12px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background:#f1f5f9;
+      color:#334155;
+      font-size:14px;
+      margin-bottom:14px;
+    }
+    h1{
+      margin:8px 0 12px;
+      font-size:28px;
+      line-height:1.3;
+    }
+    p.lead{
+      font-size:18px;
+      color:var(--muted);
+      margin:0 0 18px;
+    }
+    section{margin-top:22px}
+    h2{
+      font-size:20px;
+      margin:0 0 10px;
+      padding-right:10px;
+      border-right:4px solid var(--accent);
+    }
+    p{margin:0 0 14px;line-height:1.8}
+    ul{
+      margin:0;
+      padding:0 20px 0 0;
+      list-style:disc;
+    }
+    li{margin:6px 0}
+    .grid{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:18px;
+    }
+    @media (min-width:700px){
+      .grid{grid-template-columns:1fr 1fr}
+    }
+    .muted{color:var(--muted)}
+    .team{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:10px 20px;
+    }
+    @media (min-width:520px){
+      .team{grid-template-columns:repeat(3, 1fr)}
+    }
+    @media (min-width:860px){
+      .team{grid-template-columns:repeat(5, 1fr)}
+    }
+    .pill{
+      border:1px solid var(--border);
+      padding:10px 12px;
+      border-radius:10px;
+      background:#fcfcfd;
+      text-align:center;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card" aria-labelledby="about-title">
+      <span class="badge">من نحن</span>
+      <h1 id="about-title">زور الوادي</h1>
+      <p class="lead">
+        مرحبًا بكم في موقع <strong>زور الوادي</strong>، المنصة السياحية الخاصة بمحافظة <strong>وادي الدواسر</strong>.
+      </p>
+      <p>
+        تم تطوير هذا الموقع من قِبل طلاب <strong>جامعة الأمير سطام بن عبدالعزيز</strong> كمشروع تخرج، تحت إشراف البروفيسور
+        <strong>عبدالله الأمين</strong>.
+      </p>
+
+      <section aria-labelledby="purpose">
+        <h2 id="purpose">ما الذي نقدمه</h2>
+        <p>
+          يهدف الموقع إلى إبراز المقومات السياحية في محافظة وادي الدواسر من خلال استعراض أهم المعالم التراثية والحديثة،
+          إضافةً إلى توفير دليل متكامل يضم الفنادق والمطاعم والحدائق العامة.
+        </p>
+      </section>
+
+      <div class="grid">
+        <section aria-labelledby="vision">
+          <h2 id="vision">رؤيتنا</h2>
+          <p>أن يكون "زور الوادي" الوجهة الأولى للتعريف بجمال محافظة وادي الدواسر، وربط الزوار بمقوماتها الطبيعية والتراثية والحديثة.</p>
+        </section>
+
+        <section aria-labelledby="mission">
+          <h2 id="mission">رسالتنا</h2>
+          <p>نسعى لتقديم تجربة رقمية تسهّل على الزائر استكشاف المحافظة والتعرّف على أبرز معالمها وخدماتها السياحية.</p>
+        </section>
+      </div>
+
+      <section aria-labelledby="team">
+        <h2 id="team">فريق التطوير</h2>
+        <div class="team" role="list">
+          <div class="pill" role="listitem">الوليد عمر</div>
+          <div class="pill" role="listitem">هادي محمد</div>
+          <div class="pill" role="listitem">إبراهيم عبيد</div>
+          <div class="pill" role="listitem">نواف الهدلاء</div>
+          <div class="pill" role="listitem">فيصل الحربي</div>
+        </div>
+           
+                  <hr class="divider" />
+          
+                   <div class="gallery">
+       <img src="pic3.jpg" alt="صورة المشرف"  width="800"/>
+             <img src="pic1.jpg" alt="صورة الفريق مع اعضاء لجنة المشاريع"  width="800"/>
+                </div>
+        <p class="muted" style="margin-top:12px">
+          مشروع تخرج – جامعة الأمير سطام بن عبدالعزيز
+        </p>
+      </section>
+      <button onclick="window.location.href='Main.html'" >Back</a></button>
+    </article>
+  </main>
+  
+</body>
+</html>

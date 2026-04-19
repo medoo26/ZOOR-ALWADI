@@ -1,0 +1,96 @@
+ 
+ body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+ 
+#header {
+  position: fixed;        
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  padding: 0 20px;
+  z-index: 1000;          
+}
+
+#header-img img {
+  border-radius: 50%;
+  width: 90px;
+  height: 90px;
+
+}
+
+#h_content {
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#h_zoor_alwadi {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+
+ 
+#b-container {
+  margin-top: 140px;  
+  display: flex;
+  justify-content: center;
+}
+
+.btn-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  
+  gap: 20px;
+}
+
+.btn-grid button {
+  background-color: #000;
+  color: #fff;
+  font-size: 18px;
+  padding: 20px 40px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-grid button:hover {
+  background-color: #333;
+}
+
+ 
+#page_bottom {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 200px;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  z-index: 999;
+}
+
+#F-psau-logo {
+  max-width: 180px;
+  margin-right: 50px;
+}
+
+.footer-content {
+  color: #fff;
+}
